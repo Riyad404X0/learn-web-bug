@@ -15,6 +15,6 @@ ffuf -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.
 and add flag -fw for ignoer file has same word 
 <img width="1599" height="678" alt="3" src="https://github.com/user-attachments/assets/57837330-ed58-4e76-a04c-5d02550b54b9" />
 
-we need to save our subdomin in etc/hosts in hosts for save DNS record type A dns lockup
+we need to save our subdomin in etc/hosts in hosts for save DNS record files / type A dns lockup
 
 
