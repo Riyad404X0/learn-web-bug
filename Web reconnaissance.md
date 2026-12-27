@@ -10,4 +10,8 @@ top level domains
 ffuf -w /usr/share/wordlists/dirb/common.txt -u http://target.thm/FUZZ
 
 subdomin 
-ffuf -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt -u http://target.thm -H "Host: FUZZ.target.thm"
+ffuf -w /usr/share/wordlists/seclists/Discovery/DNS/subdomains-top1million-5000.txt -u http://target.thm -H "Host: FUZZ.target.thm" 
+
+and add flag -fw for ignoer file has same word 
+<img width="1599" height="678" alt="3" src="https://github.com/user-attachments/assets/57837330-ed58-4e76-a04c-5d02550b54b9" />
+
