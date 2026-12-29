@@ -20,3 +20,5 @@ and add flag -fw for ignoer file has same word
 we need to save our subdomin in etc/hosts in hosts for save DNS record files / type A dns lockup
 
 
+
+#  reconnaissance 
