@@ -21,4 +21,4 @@ we need to save our subdomin in etc/hosts in hosts for save DNS record files / t
 
 
 
-#  reconnaissance 
+# reconnaissance on CTF nahamstore
