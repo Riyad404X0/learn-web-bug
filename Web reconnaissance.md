@@ -22,3 +22,6 @@ we need to save our subdomin in etc/hosts in hosts for save DNS record files / t
 
 
 # reconnaissance on CTF nahamstore
+<img width="1599" height="835" alt="2026-12-29_21-03" src="https://github.com/user-attachments/assets/7f3c69ce-fe77-45c8-9fa9-f9e66d76a20d" />
+first we need to add machine ip for target in /etc/hosts file for our host-lookup table
+
