@@ -26,3 +26,8 @@ we need to save our subdomin in etc/hosts in hosts for save DNS record files / t
 first we need to add machine ip for target in /etc/hosts file for our host-lookup table
 <img width="1599" height="779" alt="2" src="https://github.com/user-attachments/assets/37b20a66-5e54-40ed-a0ba-77503b102436" />
 secend we need to access something.nahamstore.thm and add to our host file and we get subdomin www. 
+
+# port scan (namp)
+<img width="1599" height="836" alt="3" src="https://github.com/user-attachments/assets/e59bacdd-6fc7-4b96-9e0c-c40eacdd699c" />
+
+
