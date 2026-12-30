@@ -29,5 +29,8 @@ secend we need to access something.nahamstore.thm and add to our host file and w
 
 # port scan (namp)
 <img width="1599" height="836" alt="3" src="https://github.com/user-attachments/assets/e59bacdd-6fc7-4b96-9e0c-c40eacdd699c" />
+we get 22 SSH and 80 http and 8000 
+and website has admin endpoint 
+
 
 
