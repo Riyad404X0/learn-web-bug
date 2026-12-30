@@ -44,6 +44,12 @@ marketing.nahamstore.thm
 
 stock.nahamstore.thm
 
+# fuzz directory url
+<img width="1599" height="834" alt="5" src="https://github.com/user-attachments/assets/f0fa2239-e859-430c-b9c8-dd9738c6b07a" />
+we get 9 
+
+let's take look at robots.txt
+<img width="1599" height="824" alt="6" src="https://github.com/user-attachments/assets/69e12b98-2ea5-4dc6-9bfc-9078da5c4614" />
 
 
 
