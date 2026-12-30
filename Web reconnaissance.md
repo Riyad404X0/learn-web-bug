@@ -50,6 +50,6 @@ we get 9
 
 let's take look at robots.txt
 <img width="1599" height="824" alt="6" src="https://github.com/user-attachments/assets/69e12b98-2ea5-4dc6-9bfc-9078da5c4614" />
-
+we get nathing
 
 
