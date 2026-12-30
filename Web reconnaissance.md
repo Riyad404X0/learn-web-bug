@@ -32,5 +32,18 @@ secend we need to access something.nahamstore.thm and add to our host file and w
 we get 22 SSH and 80 http and 8000 
 and website has admin endpoint 
 
+# fuzz subdomain
+<img width="1599" height="832" alt="4" src="https://github.com/user-attachments/assets/35768e83-fede-41f4-ab6c-eb26a230a7ad" />
+we get 4 subdomain 
+
+www.nahamstore.thm                    
+
+shop.nahamstore.thm                    
+
+marketing.nahamstore.thm             
+
+stock.nahamstore.thm
+
+
 
 
