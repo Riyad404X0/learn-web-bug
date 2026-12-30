@@ -52,4 +52,15 @@ let's take look at robots.txt
 <img width="1599" height="824" alt="6" src="https://github.com/user-attachments/assets/69e12b98-2ea5-4dc6-9bfc-9078da5c4614" />
 we get nathing
 
+let's goes to login /admin 
+<img width="1599" height="776" alt="7" src="https://github.com/user-attachments/assets/71883d53-1582-48c2-9e44-a72ddeac12f3" />
+
+go to stock.nahamstore.thm
+<img width="1599" height="823" alt="8" src="https://github.com/user-attachments/assets/22515723-ff13-4413-b2d2-5dcc1f69e3ba" />
+go to this endpoint in picture
+<img width="1599" height="815" alt="9" src="https://github.com/user-attachments/assets/bfb0cb72-734b-4e38-a58c-12536974e88a" />
+
+
+
+
 
