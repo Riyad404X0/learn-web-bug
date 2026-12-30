@@ -24,4 +24,5 @@ we need to save our subdomin in etc/hosts in hosts for save DNS record files / t
 # reconnaissance on CTF nahamstore
 <img width="1599" height="835" alt="2026-12-29_21-03" src="https://github.com/user-attachments/assets/7f3c69ce-fe77-45c8-9fa9-f9e66d76a20d" />
 first we need to add machine ip for target in /etc/hosts file for our host-lookup table
-
+<img width="1599" height="779" alt="2" src="https://github.com/user-attachments/assets/37b20a66-5e54-40ed-a0ba-77503b102436" />
+secend we need to access something.nahamstore.thm and add to our host file and we get subdomin www. 
