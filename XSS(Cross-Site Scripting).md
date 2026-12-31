@@ -5,6 +5,10 @@ will use this payload over her
     <script>alert(1)</script>
 
 # 1
+
+http://nahamstore.thm/<script>alert(1)</script>
+
+
 <img width="1599" height="820" alt="6" src="https://github.com/user-attachments/assets/dc2a0d5d-52ad-4df6-8ddf-030e5e4cb901" />
 
 # 2
