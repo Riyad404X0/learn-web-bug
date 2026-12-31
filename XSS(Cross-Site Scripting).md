@@ -63,7 +63,7 @@ psyload => "onmouseover="alert(1)"
 <img width="1599" height="816" alt="8" src="https://github.com/user-attachments/assets/80f53948-6f9b-40f1-9a9c-457e043cf1d0" />
 
 
-#
+# solve challenge
 
 We've put quite a few XSS vulnerabilities into the web application. See if you can find them all and answer the questions below.
 Answer the questions below
