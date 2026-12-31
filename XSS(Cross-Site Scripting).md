@@ -63,3 +63,45 @@ psyload => "onmouseover="alert(1)"
 <img width="1599" height="816" alt="8" src="https://github.com/user-attachments/assets/80f53948-6f9b-40f1-9a9c-457e043cf1d0" />
 
 
+#
+
+We've put quite a few XSS vulnerabilities into the web application. See if you can find them all and answer the questions below.
+Answer the questions below
+Enter an URL ( including parameters ) of an endpoint that is vulnerable to XSS
+
+=> http://marketing.nahamstore.thm/?error=
+
+What HTTP header can be used to create a Stored XXS
+
+=> User-Agent
+
+What HTML tag needs to be escaped on the product page to get the XSS to work?
+
+=> title
+
+What JavaScript variable needs to be escaped to get the XSS to work?
+
+=> search
+
+What hidden parameter can be found on the shop home page that introduces an XSS vulnerability.
+
+=> q
+
+
+What HTML tag needs to be escaped on the returns page to get the XSS to work?
+
+=> textarea
+
+What is the value of the H1 tag of the page that uses the requested URL to create an XSS
+
+=> Page Not Found
+
+What other hidden parameter can be found on the shop which can introduce an XSS vulnerability
+
+=> discount
+
+
+
+
+
+
