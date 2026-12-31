@@ -28,9 +28,9 @@ will use this payload over her
 <img width="1599" height="866" alt="2" src="https://github.com/user-attachments/assets/b256677d-8ec4-4cff-af5c-c66589f56279" />
 # 4
 
-http://nahamstore.thm/search?q=';alert(1);//
+    http://nahamstore.thm/search?q=';alert(1);//
 
-=>';alert(1);//
+payload =>';alert(1);//
 <img width="1599" height="822" alt="3" src="https://github.com/user-attachments/assets/fb28c018-635f-4afc-a320-6b7b56fef42b" />
 
 # 5
