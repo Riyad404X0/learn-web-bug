@@ -18,6 +18,9 @@ will use this payload over her
 <img width="1599" height="823" alt="1" src="https://github.com/user-attachments/assets/1e4fbbc0-824f-4ea1-800a-b151870231c7" />
 
 # 3
+
+    User-Agent : <script>alert(1)</script>
+
 <img width="1599" height="831" alt="222" src="https://github.com/user-attachments/assets/b704128c-51bb-45e0-be6e-ba7748741610" />
 
 <img width="1599" height="867" alt="22" src="https://github.com/user-attachments/assets/810738ee-8c1c-4769-b193-8a2523db5dbc" />
