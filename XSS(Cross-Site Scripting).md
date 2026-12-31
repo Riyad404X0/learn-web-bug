@@ -26,3 +26,6 @@ http://nahamstore.thm/search?q=';alert(1);//
 
 <img width="1599" height="820" alt="4" src="https://github.com/user-attachments/assets/759d69cf-4b5a-4a9a-b847-2a8e65ee7a57" />
 
+# 6 
+
+<img width="1599" height="817" alt="5" src="https://github.com/user-attachments/assets/500ef48d-f468-4610-b8e3-a64267d184e5" />
