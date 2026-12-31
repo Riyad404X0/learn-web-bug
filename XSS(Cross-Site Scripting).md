@@ -39,3 +39,8 @@ http://nahamstore.thm/product?id=1&added=1&discount=%22onmouseover=%22alert(1)%2
 
 <img width="1599" height="826" alt="7" src="https://github.com/user-attachments/assets/7fb9cb04-1c7d-4860-ad7f-f52bb8582091" />
 
+# 8
+
+<img width="1599" height="816" alt="8" src="https://github.com/user-attachments/assets/80f53948-6f9b-40f1-9a9c-457e043cf1d0" />
+
+
